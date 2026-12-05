@@ -13,6 +13,7 @@
 The SDK is looked for in $SDK, then ../mpc-plugin-builder-sdk.
 """
 import os
+import shutil
 import subprocess
 import sys
 
@@ -33,6 +34,10 @@ def main():
     run([sys.executable, os.path.join(ROOT, "tools", "make_skin.py")], "make_skin.py")
     if args != ["--target", "native"]:
         run([sys.executable, os.path.join(SDK, "tools", "build.py"), ROOT] + args, "the SDK build")
+    # the GPL text travels with the binary (in the SDK zip and the catalog zips)
+    folder = os.path.join(ROOT, "build", "Stephane Schmitz - VST - MultiTones")
+    if os.path.isdir(folder):
+        shutil.copy2(os.path.join(ROOT, "LICENSE"), os.path.join(folder, "LICENSE"))
 
 
 if __name__ == "__main__":
