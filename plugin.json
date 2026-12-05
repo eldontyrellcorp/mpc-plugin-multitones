@@ -1,0 +1,17 @@
+{
+  "name": "MultiTones",
+  "manufacturer": "Stephane Schmitz",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "SkMT",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/multitones-arm32.so",
+  "file64": "VST/multitones-arm64.so",
+  "description": "MultiTones: nine synth engines of the Mini-Tone and Mini-Vision firmwares, with the firmwares' own code: SWARM (super-saw cluster), FMTONE (four-operator FM), WAVETONE (wavetables with phase distortion), CHIP (chip waves and arpeggio), DUALVCO, ANALOG4, WTSYNTH (wavetable layers, wave shaper, nine filters), FMDRUM (three-operator FM drums) and HHLAB (hats and cymbals). An envelope, LFO, modulation matrix, unison and glide, distortion, INSERT, SLICER, chorus, delay and reverb. 87 factory sounds.",
+  "author": "Stephane Schmitz",
+  "url": "https://github.com/eldontyrellcorp/mpc-plugin-multitones",
+  "license": "GPL-3.0-only"
+}
